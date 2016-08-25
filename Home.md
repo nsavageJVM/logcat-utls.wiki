@@ -10,5 +10,6 @@
 set a default filter set in properties file for the 'lcat.default.filter' key
 
 ## BUILD
-`gradle(w) clean build -x test` 
-`gradle(w) deployArtifact`    
+`gradle(w) clean build -x test`   
+`gradle(w) deployArtifact`  
+`java -jar artifacts/adb-utils-0.0.1.jar` 
